@@ -1,0 +1,7 @@
+name: enable-dev-mcp-gateway-testing
+schema: spec-driven
+status: proposed
+artifacts:
+  proposal: proposal.md
+  design: design.md
+  tasks: tasks.md
